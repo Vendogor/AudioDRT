@@ -1,0 +1,3 @@
+[submodule "modules/VKYSync"]
+	path = modules/VKYSync
+	url = https://github.com/Vendogor/VKYSync.git
